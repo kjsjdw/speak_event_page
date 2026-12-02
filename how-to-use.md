@@ -221,7 +221,7 @@ image: /content/images/speak-visual-talk.jpg
 
 <h3 style="margin-top: 30px;">💬 프리톡 — AI와의 자유 대화</h3>
 
-<p>정해진 진도와 별개로 AI 튜터와 자유롭게 대화하면서 배운 표현을 응용해 볼 수 있는 기능입니다. <strong>비주얼 모드</strong>(3D 캐릭터와 실시간 대화)와 <strong>기본 모드</strong>(채팅 카드 형식) 중 선택할 수 있습니다. 두 모드의 차이와 비주얼 모드 세부 기능은 아래 <a href="#toc-7" style="color: #1c49ff;">7. 상황별 학습 도구</a>에서 자세히 안내합니다.</p>
+<p>정해진 진도와 별개로 AI 튜터와 자유롭게 대화하면서 배운 표현을 응용해 볼 수 있는 기능입니다. <strong>비주얼 모드</strong>(3D 캐릭터와 실시간 대화)와 <strong>기본 모드</strong>(채팅 카드 형식) 중 선택할 수 있습니다. 두 모드의 차이와 비주얼 모드 세부 기능은 아래 <a href="#toc-7" style="color: #1c49ff;">7. 상황별 학습 도구</a>에서 자세히 안내하며, 실제 대화 화면 영상은 <a href="/freetalk/" style="color: #1c49ff;">스픽 프리톡 사용법</a>에서 볼 수 있습니다.</p>
 
 <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
 

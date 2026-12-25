@@ -54,7 +54,7 @@ image: /content/images/speak-curriculum.jpg
   <tbody>
     <tr>
       <td><strong>한국어</strong></td>
-      <td><strong>영어, 일본어, 중국어</strong></td>
+      <td><strong>영어, 일본어, 중국어(간체)</strong></td>
       <td>한국어</td>
     </tr>
     <tr>
@@ -65,7 +65,12 @@ image: /content/images/speak-curriculum.jpg
   </tbody>
 </table>
 
-<p>그러니까 일본어나 중국어가 목표라면 모국어를 한국어 그대로 두고 배우는 언어만 바꾸면 돼요. 스페인어·프랑스어·이탈리아어는 아직 한국어로는 안 되고, 모국어를 영어로 바꿔서 영어 설명으로 배워야 해요. 영어로 설명을 알아듣는 게 편한 분이라면 영어 연습도 같이 되는 셈이에요.</p>
+<p>그러니까 일본어나 중국어가 목표라면 모국어를 한국어 그대로 두고 배우는 언어만 바꾸면 돼요. 스페인어·프랑스어·이탈리아어에 관심이 있다면 모국어를 영어로 바꿔서 <strong>영어 설명으로 배울 수 있어요.</strong> 설명을 영어로 듣다 보니 새 언어를 배우면서 영어 듣기까지 같이 연습되는 게 오히려 장점이에요.</p>
+
+<div class="step-media" style="margin: 20px 0 8px 0;">
+  <img src="/content/images/lang-setting-korean.jpg" alt="스픽 코스 언어 설정 화면 - 나의 모국어 한국어, 배우고자 하는 언어 영어·일본어·중국어 간체" loading="lazy" style="display:block; width:100%; max-width:340px; margin:0 auto; border-radius:12px;">
+</div>
+<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">모국어를 한국어로 두면 배우고자 하는 언어에 영어·일본어·중국어 간체가 떠요.</p>
 
 <hr style="border: 0; border-top: 1px solid #eee; margin: 30px 0;">
 
@@ -90,7 +95,12 @@ image: /content/images/speak-curriculum.jpg
   </tbody>
 </table>
 
-<p>일본어는 히라가나도 모르는 왕초보부터 고급까지 단계가 쭉 있어서, 처음 시작하는 분이든 어느 정도 하는 분이든 내 수준에 맞춰 들어가면 돼요. 중국어는 중상급까지 있어서 처음 배우는 분이나 기초를 다시 다지려는 분께 잘 맞아요. 이미 중국어를 꽤 잘하는 고급 학습자라면 레벨이 조금 아쉬울 수 있어요.</p>
+<p>일본어는 히라가나도 모르는 왕초보부터 고급까지 단계가 쭉 있어서, 처음 시작하는 분이든 어느 정도 하는 분이든 내 수준에 맞춰 들어가면 돼요. 중국어는 왕초보부터 중상급까지 단계별로 차근차근 올라갈 수 있어서, 처음 배우는 분이나 기초를 다시 다지려는 분께 딱 맞아요. 참고로 중국어는 <strong>간체</strong>로 배워요.</p>
+
+<div class="step-media" style="margin: 20px 0 8px 0;">
+  <img src="/content/images/chinese-course-list.jpg" alt="스픽 중국어 간체 코스 목록 - 왕초보 중국어1, 왕초보 중국어2 (A1)" loading="lazy" style="display:block; width:100%; max-width:340px; margin:0 auto; border-radius:12px;">
+</div>
+<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">중국어 간체 코스는 왕초보 중국어1·2(A1)부터 시작해요.<br>길 찾기, 식당 주문처럼 여행에서 바로 쓰는 표현부터 배워요.</p>
 
 <hr style="border: 0; border-top: 1px solid #eee; margin: 30px 0;">
 
@@ -112,22 +122,49 @@ image: /content/images/speak-curriculum.jpg
 
 <p>일본어나 중국어는 주변에 대화 연습할 상대를 찾기가 영어보다 더 어려운데, 부담 없이 말해 볼 상대가 앱 안에 있다는 게 좋아요. 영어로 프리톡을 하는 모습은 <a href="/freetalk/" style="color: #1c49ff;">스픽 프리톡 사용법</a>의 쇼츠에서 볼 수 있어요. 일본어·중국어도 기능은 같으니 참고해 보세요.</p>
 
-{% comment %}
-  ▼ 영상 자리 (지금은 사이트에 안 보임)
-  유튜브 영상 ID(예: ZstnTrV_mTQ)와 표지 이미지를 넣고 comment/endcomment 줄을 지우면 표시됩니다.
-{% endcomment %}
+<p>아래는 제가 일본어 코스를 직접 써 보면서 녹화하고 캡처한 화면이에요. 영어 코스를 써 본 분이라면 익숙한 화면일 거예요.</p>
 
-{% comment %}
-<p><strong>🇯🇵 제가 일본어 코스를 써 본 화면</strong></p>
+<h3 style="margin-top: 30px;">🗣️ 스피킹 레슨 — 일본어 발음을 한글로 보여 줘요</h3>
 
-{% include youtube-lite.html id="일본어영상ID" poster="/content/images/japanese-shorts.jpg" ratio="9 / 16" max_width="340px" title="스픽 일본어 코스 실제 화면 쇼츠" alt="스픽 앱에서 한국어로 일본어 레슨을 하는 녹화 화면" caption="스픽 일본어 코스를 한국어 설정으로 직접 써 본 화면을 녹화해 짧게 담았어요." %}
-{% endcomment %}
+<p>일본어 문장 위에 <strong>한글로 읽는 법</strong>이 같이 나와요. "こんにちは" 위에 "콘니찌와"가 붙어 있는 식이라, 히라가나를 아직 못 읽어도 바로 따라 말할 수 있어요. 말하고 나면 "그거예요!", "잘했어요!" 같은 반응이 나오고, <strong>모범 발음</strong>과 <strong>내 발음</strong>을 번갈아 들어 보면서 비교할 수 있어요. 표현마다 언제 쓰는 말인지도 한국어로 짧게 설명해 줘요.</p>
 
-{% comment %}
-<p><strong>🇨🇳 제가 중국어 코스를 써 본 화면</strong></p>
+<div class="step-media" style="margin: 20px 0 8px 0;">
+  <video autoplay loop muted playsinline preload="metadata" style="display:block; width:100%; max-width:360px; margin:0 auto; border-radius:12px;">
+    <source src="/content/videos/japanese-speaking-lesson.mp4" type="video/mp4">
+    스픽 일본어 스피킹 레슨 녹화 영상
+  </video>
+</div>
+<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">일본어 스피킹 레슨 화면이에요. 인사말을 한글 발음을 보면서 따라 말하고,<br>모범 발음과 내 발음을 비교해 볼 수 있어요.</p>
 
-{% include youtube-lite.html id="중국어영상ID" poster="/content/images/chinese-shorts.jpg" ratio="9 / 16" max_width="340px" title="스픽 중국어 코스 실제 화면 쇼츠" alt="스픽 앱에서 한국어로 중국어 레슨을 하는 녹화 화면" caption="스픽 중국어 코스를 한국어 설정으로 직접 써 본 화면을 녹화해 짧게 담았어요." %}
-{% endcomment %}
+<h3 style="margin-top: 30px;">🎬 원어민 선생님 영상 레슨</h3>
+
+<p>영어 코스처럼 일본어도 <strong>원어민 선생님이 나오는 영상 레슨</strong>이 있어요. 선생님이 "さようなら", "またね" 같은 표현을 직접 말해 주고, 바로 이어서 제가 따라 말하는 카드가 나와요. "사요나라는 오랫동안 헤어질 때 쓰는 인사"처럼 상황 설명도 붙어 있어서, 비슷한 표현의 차이를 자연스럽게 알게 돼요.</p>
+
+<div class="step-media" style="margin: 20px 0 8px 0;">
+  <video autoplay loop muted playsinline preload="metadata" style="display:block; width:100%; max-width:360px; margin:0 auto; border-radius:12px;">
+    <source src="/content/videos/japanese-video-lesson.mp4" type="video/mp4">
+    스픽 일본어 원어민 선생님 영상 레슨 녹화 영상
+  </video>
+</div>
+<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">원어민 선생님이 작별 인사를 알려 주는 영상 레슨이에요.<br>영상이 끝나면 바로 따라 말하기 카드가 나와요.</p>
+
+<h3 style="margin-top: 30px;">💬 일본어 프리톡 — 3D 캐릭터와 롤플레이</h3>
+
+<p>영어처럼 일본어도 비주얼 모드 프리톡을 쓸 수 있어요. 제가 해 본 건 "러닝화를 찾고 있다고 점원에게 말하기" 미션이었는데, 매장 배경에서 점원 캐릭터가 말을 걸어와요. 뭐라고 해야 할지 막히면 <strong>힌트</strong>를 눌러 보세요. 할 말을 일본어 발음 그대로 한글로 보여 주고 뜻까지 알려 줘서, 왕초보도 대화를 끝까지 이어갈 수 있어요.</p>
+
+<div class="step-media" style="margin: 20px 0 8px 0;">
+  <img src="/content/images/japanese-freetalk.jpg" alt="스픽 일본어 프리톡 화면 - 러닝화를 찾고 있다고 점원에게 말하기 미션과 한글 발음 힌트" loading="lazy" style="display:block; width:100%; max-width:340px; margin:0 auto; border-radius:12px;">
+</div>
+<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">힌트를 누르면 "란닝구 슈-즈 오 사가시떼 이마스"처럼<br>할 말을 한글 발음과 뜻으로 보여 줘요.</p>
+
+<h3 style="margin-top: 30px;">🔰 왕초보라면 '초보 모드'를 켜 두세요</h3>
+
+<p>레슨 설정에서 <strong>초보 모드</strong>를 고르면 <strong>한글 표시, 항상 힌트 표시, 교정 사항 항상 표시, 번역 항상 표시</strong>가 한꺼번에 켜져요. 일본어·중국어를 처음 시작한다면 이걸 켜 두는 게 훨씬 편해요. 레슨 중에도 언제든 바꿀 수 있으니, 익숙해지면 하나씩 꺼 보세요.</p>
+
+<div class="step-media" style="margin: 20px 0 8px 0;">
+  <img src="/content/images/japanese-beginner-mode.jpg" alt="스픽 레슨 설정 화면 - 초보 모드 선택 시 한글 표시·항상 힌트 표시·교정 사항 항상 표시·번역 항상 표시" loading="lazy" style="display:block; width:100%; max-width:340px; margin:0 auto; border-radius:12px;">
+</div>
+<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">초보 모드를 고르면 한글 표시, 힌트, 교정, 번역이 모두 켜져요.</p>
 
 <hr style="border: 0; border-top: 1px solid #eee; margin: 30px 0;">
 
@@ -145,21 +182,14 @@ image: /content/images/speak-curriculum.jpg
 
 <h2 id="toc-6" style="font-size: 1.4rem; font-weight: bold; padding-top: 100px; margin-top: -80px; padding-bottom: 20px;">6. 이런 분께 잘 맞아요</h2>
 
-<h3 style="margin-top: 30px;">✅ 추천해요</h3>
-
 <ul>
   <li>일본 여행을 앞두고 기초 회화를 익히고 싶은 분</li>
   <li>일본어나 중국어를 처음 시작하는데, 문법책보다 말하기부터 해 보고 싶은 분</li>
   <li>이미 스픽으로 영어를 하고 있어서, 추가 비용 없이 다른 언어도 써 보고 싶은 분</li>
   <li>회화 상대 없이 혼자 일본어·중국어 말하기를 연습하고 싶은 분</li>
+  <li>영어에 어느 정도 익숙해서, 영어 설명으로 스페인어·프랑스어·이탈리아어까지 도전해 보고 싶은 분</li>
 </ul>
 
-<h3 style="margin-top: 30px;">⚠️ 한 번 더 생각해 보세요</h3>
-
-<ul>
-  <li>중국어를 이미 고급 수준으로 하는 분 (중국어는 중상급까지 있어요)</li>
-  <li>스페인어·프랑스어·이탈리아어를 한국어 설명으로 배우고 싶은 분 (이 언어들은 영어로 배워야 해요)</li>
-</ul>
 
 <hr style="border: 0; border-top: 1px solid #eee; margin: 30px 0;">
 
@@ -177,9 +207,9 @@ image: /content/images/speak-curriculum.jpg
 
 <p>아니요. 지금 쓰고 있는 스픽 멤버십으로 추가 결제 없이 쓸 수 있어요.</p>
 
-<h3 style="margin-top: 30px;">Q. 스페인어나 프랑스어도 한국어로 배울 수 있나요?</h3>
+<h3 style="margin-top: 30px;">Q. 스페인어나 프랑스어도 배울 수 있나요?</h3>
 
-<p>아직은 안 돼요. 스페인어·프랑스어·이탈리아어는 모국어를 영어로 설정해야 배울 수 있어서, 설명도 영어로 나와요.</p>
+<p>네, 배울 수 있어요. 모국어를 영어로 설정하면 스페인어·프랑스어·이탈리아어를 <strong>영어 설명으로</strong> 배울 수 있어요. 새 언어와 영어를 같이 연습하는 셈이라, 영어에 어느 정도 익숙한 분께 특히 잘 맞아요.</p>
 
 <h3 style="margin-top: 30px;">Q. 일본어·중국어는 영어보다 기능이 적나요?</h3>
 

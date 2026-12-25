@@ -102,7 +102,7 @@ image: /content/images/speak-curriculum.jpg
   <p style="margin: 0; line-height: 1.7;">💡 <strong>멤버십 하나로 영어·일본어·중국어를 다 쓸 수 있다</strong>는 게 생각보다 큰 장점이에요. 언어마다 앱을 따로 결제하지 않아도 되니까, 영어 하다가 지루할 때 일본어 레슨을 하나 해 보는 식으로 가볍게 써 볼 수 있어요.</p>
 </div>
 
-<p>멤버십 가격과 할인 적용 방법은 <a href="/discount/" style="color: #1c49ff;">스픽 할인코드 가격 가이드</a>에 정리해 두었어요.</p>
+<p>한 번 결제로 세 언어를 다 쓰는 셈이라, 결제 전에 <a href="/discount/" style="color: #1c49ff;">스픽 할인코드 가격 가이드</a>에서 할인가부터 확인해 보세요.</p>
 
 <hr style="border: 0; border-top: 1px solid #eee; margin: 30px 0;">
 
@@ -110,7 +110,7 @@ image: /content/images/speak-curriculum.jpg
 
 <p>직접 써 보니 일본어·중국어도 <strong>영어랑 기능이 다 똑같아요.</strong> 레슨만 맛보기로 들어 있는 게 아니라, 영어에서 쓰던 <strong>프리톡이나 AI 튜터</strong> 같은 기능까지 그대로 쓸 수 있어요. 영어로 스픽을 써 본 분이라면 언어만 바뀌었을 뿐 쓰는 방법은 똑같아서 따로 익힐 게 없어요.</p>
 
-<p>일본어나 중국어는 주변에 대화 연습할 상대를 찾기가 영어보다 더 어려운데, 부담 없이 말해 볼 상대가 앱 안에 있다는 게 좋아요. 프리톡이 어떻게 생겼는지는 <a href="/freetalk/" style="color: #1c49ff;">스픽 프리톡 사용법</a>에 영어 대화 영상과 함께 정리해 두었어요.</p>
+<p>일본어나 중국어는 주변에 대화 연습할 상대를 찾기가 영어보다 더 어려운데, 부담 없이 말해 볼 상대가 앱 안에 있다는 게 좋아요. 영어로 프리톡을 하는 모습은 <a href="/freetalk/" style="color: #1c49ff;">스픽 프리톡 사용법</a>의 쇼츠에서 볼 수 있어요. 일본어·중국어도 기능은 같으니 참고해 보세요.</p>
 
 {% comment %}
   ▼ 영상 자리 (지금은 사이트에 안 보임)

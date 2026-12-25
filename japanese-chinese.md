@@ -30,7 +30,7 @@ image: /content/images/speak-curriculum.jpg
     <li><a href='#toc-1' style="color: #4a5568; text-decoration: none;">어떤 언어를 배울 수 있을까</a></li>
     <li><a href='#toc-2' style="color: #4a5568; text-decoration: none;">일본어·중국어 레벨은 어디까지</a></li>
     <li><a href='#toc-3' style="color: #4a5568; text-decoration: none;">추가 결제 없이 쓸 수 있어요</a></li>
-    <li><a href='#toc-4' style="color: #4a5568; text-decoration: none;">프리톡·AI 튜터도 돼요</a></li>
+    <li><a href='#toc-4' style="color: #4a5568; text-decoration: none;">기능은 영어랑 똑같아요</a></li>
     <li><a href='#toc-5' style="color: #4a5568; text-decoration: none;">배우는 언어 바꾸는 방법</a></li>
     <li><a href='#toc-6' style="color: #4a5568; text-decoration: none;">이런 분께 잘 맞아요</a></li>
     <li><a href='#toc-7' style="color: #4a5568; text-decoration: none;">자주 묻는 질문</a></li>
@@ -106,11 +106,28 @@ image: /content/images/speak-curriculum.jpg
 
 <hr style="border: 0; border-top: 1px solid #eee; margin: 30px 0;">
 
-<h2 id="toc-4" style="font-size: 1.4rem; font-weight: bold; padding-top: 100px; margin-top: -80px; padding-bottom: 20px;">4. 프리톡·AI 튜터도 돼요</h2>
+<h2 id="toc-4" style="font-size: 1.4rem; font-weight: bold; padding-top: 100px; margin-top: -80px; padding-bottom: 20px;">4. 기능은 영어랑 똑같아요</h2>
 
-<p>일본어·중국어도 레슨만 있는 게 아니라, 영어에서 쓰던 <strong>프리톡이나 AI 튜터 같은 기능</strong>을 그대로 쓸 수 있어요. 레슨에서 배운 표현을 AI랑 대화하면서 직접 써 볼 수 있다는 뜻이에요.</p>
+<p>직접 써 보니 일본어·중국어도 <strong>영어랑 기능이 다 똑같아요.</strong> 레슨만 맛보기로 들어 있는 게 아니라, 영어에서 쓰던 <strong>프리톡이나 AI 튜터</strong> 같은 기능까지 그대로 쓸 수 있어요. 영어로 스픽을 써 본 분이라면 언어만 바뀌었을 뿐 쓰는 방법은 똑같아서 따로 익힐 게 없어요.</p>
 
 <p>일본어나 중국어는 주변에 대화 연습할 상대를 찾기가 영어보다 더 어려운데, 부담 없이 말해 볼 상대가 앱 안에 있다는 게 좋아요. 프리톡이 어떻게 생겼는지는 <a href="/freetalk/" style="color: #1c49ff;">스픽 프리톡 사용법</a>에 영어 대화 영상과 함께 정리해 두었어요.</p>
+
+{% comment %}
+  ▼ 영상 자리 (지금은 사이트에 안 보임)
+  유튜브 영상 ID(예: ZstnTrV_mTQ)와 표지 이미지를 넣고 comment/endcomment 줄을 지우면 표시됩니다.
+{% endcomment %}
+
+{% comment %}
+<p><strong>🇯🇵 제가 일본어 코스를 써 본 화면</strong></p>
+
+{% include youtube-lite.html id="일본어영상ID" poster="/content/images/japanese-shorts.jpg" ratio="9 / 16" max_width="340px" title="스픽 일본어 코스 실제 화면 쇼츠" alt="스픽 앱에서 한국어로 일본어 레슨을 하는 녹화 화면" caption="스픽 일본어 코스를 한국어 설정으로 직접 써 본 화면을 녹화해 짧게 담았어요." %}
+{% endcomment %}
+
+{% comment %}
+<p><strong>🇨🇳 제가 중국어 코스를 써 본 화면</strong></p>
+
+{% include youtube-lite.html id="중국어영상ID" poster="/content/images/chinese-shorts.jpg" ratio="9 / 16" max_width="340px" title="스픽 중국어 코스 실제 화면 쇼츠" alt="스픽 앱에서 한국어로 중국어 레슨을 하는 녹화 화면" caption="스픽 중국어 코스를 한국어 설정으로 직접 써 본 화면을 녹화해 짧게 담았어요." %}
+{% endcomment %}
 
 <hr style="border: 0; border-top: 1px solid #eee; margin: 30px 0;">
 
@@ -164,13 +181,13 @@ image: /content/images/speak-curriculum.jpg
 
 <p>아직은 안 돼요. 스페인어·프랑스어·이탈리아어는 모국어를 영어로 설정해야 배울 수 있어서, 설명도 영어로 나와요.</p>
 
-<h3 style="margin-top: 30px;">Q. 일본어에서도 프리톡이나 AI 튜터를 쓸 수 있나요?</h3>
+<h3 style="margin-top: 30px;">Q. 일본어·중국어는 영어보다 기능이 적나요?</h3>
 
-<p>네. 일본어·중국어에서도 프리톡이나 AI 튜터 같은 기능을 쓸 수 있어서, 레슨에서 배운 표현으로 대화 연습까지 할 수 있어요.</p>
+<p>아니요, 영어랑 기능이 똑같아요. 프리톡이나 AI 튜터도 쓸 수 있어서, 레슨에서 배운 표현으로 대화 연습까지 할 수 있어요.</p>
 
 <hr style="border: 0; border-top: 1px solid #eee; margin: 40px 0;">
 
-<p>스픽 멤버십 하나로 영어뿐 아니라 일본어·중국어까지 한국어로 배울 수 있게 됐어요. 추가 결제도 없고 프리톡·AI 튜터까지 쓸 수 있으니, 영어 공부하면서 다른 언어도 조금씩 해 보고 싶었던 분이라면 설정에서 언어만 한 번 바꿔 보세요. 스픽의 전체 코스 구성은 <a href="/curriculum/" style="color: #1c49ff;">스픽 커리큘럼</a>에, 기본 사용법은 <a href="/how-to-use/" style="color: #1c49ff;">스픽 사용법</a>에 정리해 두었어요.</p>
+<p>스픽 멤버십 하나로 영어뿐 아니라 일본어·중국어까지 한국어로 배울 수 있게 됐어요. 추가 결제도 없고 기능도 영어랑 똑같으니, 영어 공부하면서 다른 언어도 조금씩 해 보고 싶었던 분이라면 설정에서 언어만 한 번 바꿔 보세요. 스픽의 전체 코스 구성은 <a href="/curriculum/" style="color: #1c49ff;">스픽 커리큘럼</a>에, 기본 사용법은 <a href="/how-to-use/" style="color: #1c49ff;">스픽 사용법</a>에 정리해 두었어요.</p>
 
 <div class="cta-buttons" style="margin-top: 30px;">
 

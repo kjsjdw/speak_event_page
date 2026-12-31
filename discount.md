@@ -15,7 +15,7 @@ image: /content/images/discount.jpg
        style="display:block; margin:0 auto;">
 </div>
 
-<h1 style="padding-bottom: 20px;">스픽 할인코드 적용가와 결제 전 확인 사항 (2026년 12월 기준)</h1>
+<h1 style="padding-bottom: 20px;">스픽 할인코드 적용가와 결제 전 확인 사항 (2027년 1월 기준)</h1>
 
 <p>스픽 결제를 앞두고 계신다면 할인율 숫자보다 <strong>내 상황에 실제로 적용되는 조건</strong>을 확인하는 편이 더 중요합니다. 할인 혜택은 링크마다 적용 대상이 다르고, 웹과 앱 결제의 최종 금액도 시점별 프로모션에 따라 달라질 수 있어요. 이 페이지는 결제 화면에서 무엇을 먼저 확인해야 하는지, 결제 방식과 이용 상황별로 어떤 점을 챙기면 좋은지, 자동 갱신·환불·업그레이드까지 결제 전에 짚어두면 좋을 실용 정보를 공식 안내 기준으로 정리했습니다.</p>
 
@@ -30,6 +30,13 @@ image: /content/images/discount.jpg
   </a>
 
 </div>
+
+<div style="background-color: #fff8e6; border: 1px solid #f6c453; border-radius: 12px; padding: 18px 22px; margin: 24px 0;">
+  <p style="margin: 0 0 8px 0; font-weight: bold; color: #1a202c;">🎉 2027 새해 프로모션 — 1월 13일(수)까지</p>
+  <p style="margin: 0; line-height: 1.7;">"말하고 싶다면, 스픽!" 새해 프로모션이 <strong>딱 1월 13일까지만</strong> 진행돼요. 이 페이지의 <strong>프리미엄 플러스 버튼</strong>에 있는 링크로 시작하면, 이 기간 동안 <strong>가장 저렴한 가격</strong>으로 시작할 수 있어요. 새해맞이 영어·일본어 공부, 스픽과 함께해 보세요.</p>
+  <p style="margin: 8px 0 0 0; font-size: 0.9rem; color: #718096;">프로모션 기간: 2027년 1월 1일(금) ~ 1월 13일(수)</p>
+</div>
+
 
 <div class='toc-container' style="background-color: #f8faff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 25px; margin: 30px 0;">
   <h2 class='toc-title' style="margin-top: 0; margin-bottom: 15px; font-size: 1.1rem; color: #1a202c; border: none; padding: 0;">📑 목차</h2>

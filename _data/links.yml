@@ -4,4 +4,6 @@
 # 아래 URL만 바꾸면 사이트의 모든 버튼에 자동 반영됩니다.
 
 premium: "https://app.usespeak.com/kr-ko/i/COABTO"
-premium_plus: "https://app.usespeak.com/kr-ko/sale/kr-affiliate?utm_source=affiliate_tolt&utm_medium=affiliate&ref=moon3"
+# 2027 새해 프로모션(1/1~1/13) 링크. 1/14에 아래 상시 링크로 되돌릴 것
+# 상시: https://app.usespeak.com/kr-ko/sale/kr-affiliate?utm_source=affiliate_tolt&utm_medium=affiliate&ref=moon3
+premium_plus: "https://app.usespeak.com/kr-ko/sale/kr-2027-new-year?utm_source=affiliate_tolt&utm_medium=affiliate&ref=moon4"

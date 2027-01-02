@@ -35,7 +35,7 @@ image: /content/images/reviews.jpg
     <li><a href="#qna-2" style="color: #4a5568; text-decoration: none;">바쁜데 하루에 얼마나 해야 할까요?</a></li>
     <li><a href="#qna-3" style="color: #4a5568; text-decoration: none;">왕초보라 말이 막히면 어떡하죠?</a></li>
     <li><a href="#qna-4" style="color: #4a5568; text-decoration: none;">프리미엄이랑 프리미엄 플러스, 뭘 골라야 할까요?</a></li>
-    <li><a href="#qna-5" style="color: #4a5568; text-decoration: none;">영어 말고 다른 언어도 쓸 만한가요?</a></li>
+    <li><a href="#qna-5" style="color: #4a5568; text-decoration: none;">영어 말고 일본어도 되나요?</a></li>
     <li><a href="#qna-6" style="color: #4a5568; text-decoration: none;">솔직히 아쉬운 점은 없나요?</a></li>
   </ol>
 </div>
@@ -82,9 +82,9 @@ image: /content/images/reviews.jpg
 <p>한 시간짜리 인강은 며칠 지나면 밀리기 마련이잖아요. 저는 바쁜 날엔 <strong>딱 10분만</strong> 해요. 화면 오른쪽 위 <strong>불꽃(연속 학습 기록)</strong>을 안 꺼뜨리는 게 제 목표예요.</p>
 
 <div class="step-media" style="margin: 20px 0 8px 0;">
-  <img src="/content/images/review-streak-home.jpg" alt="스픽 홈 화면 - 오른쪽 위 연속 학습 불꽃 기록과 코스 레슨" loading="lazy" style="display:block; width:100%; max-width:360px; margin:0 auto; border-radius:12px;">
+  <img src="/content/images/review-streak-home.jpg" alt="스픽 영어 코스 홈 화면 - 오른쪽 위 연속 학습 불꽃 기록과 유닛 레슨" loading="lazy" style="display:block; width:100%; max-width:360px; margin:0 auto; border-radius:12px;">
 </div>
-<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">홈 화면 오른쪽 위 불꽃 숫자가 제 연속 학습 기록이에요.</p>
+<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">영어 코스 홈 화면이에요. 오른쪽 위 불꽃 숫자가 제 연속 학습 기록이에요.</p>
 
 <p>10분이 짧아 보여도, 빈칸을 채워 소리 내어 말하는 스피킹 연습이나 프리톡을 하면 <strong>보는 시간보다 말하는 시간이 훨씬 길어요.</strong> 그래서 생각보다 많은 문장을 입 밖으로 내게 돼요. 제가 6년째 앱을 안 지우고 있는 가장 큰 이유예요.</p>
 
@@ -151,7 +151,7 @@ image: /content/images/reviews.jpg
 
 <p>기초 표현을 차근차근 따라 말하는 게 목표라면 프리미엄으로도 충분해요. 저처럼 <strong>실전처럼 수다 떨고, 내 실수를 자동으로 모아서 복습</strong>까지 하고 싶다면 프리미엄 플러스가 만족도가 훨씬 높았어요. 기능 차이는 <a href="/premium-vs-plus/" style="color: #1c49ff;">프리미엄 vs 프리미엄 플러스 비교</a>에 더 자세히 있어요.</p>
 
-<h3 id="qna-5" style="padding-top: 90px; margin-top: -70px;">Q5. 영어 말고 다른 언어도 쓸 만한가요?</h3>
+<h3 id="qna-5" style="padding-top: 90px; margin-top: -70px;">Q5. 영어 말고 일본어도 되나요?</h3>
 
 <p>영어만 되는 줄 아는 분이 많은데, 이제 <strong>일본어 코스</strong>가 나왔고 <strong>중국어(간체)</strong>도 모국어를 한국어로 둔 채 배울 수 있어요. 구조는 영어랑 같아서, 짧은 영상을 보고 따라 말하면서 발음이나 장음 같은 포인트를 짚어 줘요.</p>
 
@@ -160,12 +160,7 @@ image: /content/images/reviews.jpg
 </div>
 <p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">일본어 코스 영상 레슨 화면이에요.</p>
 
-<p>코스 설정에서 <strong>모국어를 영어로 바꾸면 스페인어·프랑스어·이탈리아어</strong>까지 영어 설명으로 배울 수 있어요. 스페인어·프랑스어·이탈리아어 레슨과 레스토랑·파티 롤플레이도 직접 들어가 봤는데 구조가 그대로라, 한 앱으로 제2외국어까지 맛보기 좋았어요.</p>
-
-<div class="step-media" style="margin: 20px 0 8px 0;">
-  <img src="/content/images/review-spanish-lesson.jpg" alt="스픽 스페인어 레슨 - Soy de los Estados Unidos 따라 말하기 카드" loading="lazy" style="display:block; width:100%; max-width:360px; margin:0 auto; border-radius:12px;">
-</div>
-<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">모국어를 영어로 바꾸고 들어가 본 스페인어 레슨이에요.</p>
+<p>저는 영어가 메인이라 일본어는 가볍게 곁들이는 정도로 쓰고 있어요. 참고로 모국어를 영어로 바꾸면 스페인어·프랑스어·이탈리아어도 영어 설명으로 배울 수 있어요.</p>
 
 <p>일본어·중국어 코스는 <a href="/japanese-chinese/" style="color: #1c49ff;">스픽 일본어·중국어 한국어로 배우기</a>에 영상과 함께 정리해 두었어요.</p>
 

@@ -2,7 +2,8 @@
 layout: default
 title: "스픽 환불 규정과 결제 경로별 구독 취소 방법"
 permalink: /refund/
-description: "스픽 7일 이내 전액 환불 조건과 부분 환불 계산법, 앱스토어·구글 플레이·웹 결제별 절차를 정리했습니다."
+description: "스픽 구독취소·해지 방법과 환불 규정을 정리했습니다. 7일 이내 전액 환불 조건, 연간 결제 부분 환불 계산법, 자동결제·할부결제 취소와 영수증 확인까지 앱스토어·구글 플레이·웹 결제별로 안내합니다."
+last_modified_at: 2027-01-02
 image: /content/images/refund.jpg
 ---
 
@@ -17,7 +18,7 @@ image: /content/images/refund.jpg
 
 <h1 style="padding-bottom: 20px;">스픽 환불 규정과 결제 경로별 구독 취소 방법</h1>
 
-<p>스픽 멤버십을 결제하셨는데 더 이상 이용하지 않으시거나 본인에게 맞지 않다고 느끼신다면, 결제 경로와 시점에 따라 환불 또는 구독 취소가 가능합니다. 이 페이지에서는 스픽 환불 규정 전반과, 결제 수단별(애플 앱스토어 / 구글 플레이스토어 / 스픽 웹사이트) 신청 절차를 모두 정리해 드립니다.</p>
+<p>스픽 멤버십을 결제하셨는데 더 이상 이용하지 않으시거나 본인에게 맞지 않다고 느끼신다면, 결제 경로와 시점에 따라 환불 또는 구독 취소가 가능합니다. 이 페이지에서는 스픽 환불 규정 전반과, 결제 수단별(애플 앱스토어 / 구글 플레이스토어 / 스픽 웹사이트) 신청 절차를 모두 정리해 드립니다. 정기결제·자동결제 해지, 할부 결제 중 취소, 결제 영수증 확인 방법도 함께 안내합니다.</p>
 
 <div class='toc-container' style="background-color: #f8faff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 25px; margin: 30px 0;">
   <h2 class='toc-title' style="margin-top: 0; margin-bottom: 15px; font-size: 1.1rem; color: #1a202c; border: none; padding: 0;">📑 목차</h2>
@@ -25,7 +26,7 @@ image: /content/images/refund.jpg
     <li><a href='#toc-1' style="color: #4a5568; text-decoration: none;">구독 취소와 환불 — 차이점부터 알아두기</a></li>
     <li><a href='#toc-2' style="color: #4a5568; text-decoration: none;">스픽 환불 규정 한눈에 보기</a></li>
     <li><a href='#toc-3' style="color: #4a5568; text-decoration: none;">결제 경로별 환불 신청 방법</a></li>
-    <li><a href='#toc-4' style="color: #4a5568; text-decoration: none;">결제 경로별 구독 취소 방법</a></li>
+    <li><a href='#toc-4' style="color: #4a5568; text-decoration: none;">결제 경로별 구독 취소(해지) 방법</a></li>
     <li><a href='#toc-5' style="color: #4a5568; text-decoration: none;">7일 이후 부분 환불 계산법</a></li>
     <li><a href='#toc-6' style="color: #4a5568; text-decoration: none;">자주 묻는 질문(FAQ)</a></li>
   </ol>
@@ -41,6 +42,8 @@ image: /content/images/refund.jpg
 * **환불 요청**: 결제 금액 자체를 돌려받기 위한 절차입니다. 결제일로부터 경과한 시간에 따라 **전액 또는 부분 환불**이 가능합니다.
 
 <p>📌 즉, "다음 결제만 막고 싶다" → 구독 취소 / "낸 돈을 돌려받고 싶다" → 환불 요청 으로 진행하시면 됩니다.</p>
+
+<p>흔히 말하는 <strong>스픽 해지, 정기결제 해지, 자동결제 취소</strong>는 모두 위의 "구독 취소"에 해당합니다. 해지만 해서는 돈이 돌아오지 않으니, 환불까지 원하시면 환불 요청을 따로 진행해 주세요.</p>
 
 <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
 
@@ -82,9 +85,9 @@ image: /content/images/refund.jpg
 
 <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
 
-<h2 id="toc-4" style="font-size: 1.4rem; font-weight: bold; padding-top: 100px; margin-top: -80px; padding-bottom: 20px;">4. 결제 경로별 구독 취소 방법</h2>
+<h2 id="toc-4" style="font-size: 1.4rem; font-weight: bold; padding-top: 100px; margin-top: -80px; padding-bottom: 20px;">4. 결제 경로별 구독 취소(해지) 방법</h2>
 
-<p>다음 자동 갱신을 중단하고 싶으실 때는 결제 경로별로 다음과 같이 진행하시면 됩니다. 구독 취소 이후에도 <strong>만료일까지는 정상 이용 가능</strong>하며, 별도로 환불은 진행되지 않습니다.</p>
+<p>정기결제·자동결제를 끄고 싶을 때, 즉 다음 자동 갱신을 중단하고 싶으실 때는 결제 경로별로 다음과 같이 진행하시면 됩니다. 구독 취소 이후에도 <strong>만료일까지는 정상 이용 가능</strong>하며, 별도로 환불은 진행되지 않습니다.</p>
 
 <h3 style="margin-top: 20px;">🍎 애플 앱스토어로 구독권을 구매한 경우</h3>
 
@@ -158,7 +161,7 @@ image: /content/images/refund.jpg
 
   <hr style="margin-bottom: 20px;">
 
-  <h3>❓ 할부 결제 중에 구독 취소하면 할부도 같이 멈추나요?</h3>
+  <h3>❓ 할부 결제 중에 구독 취소(해지)하면 할부도 같이 멈추나요?</h3>
   <p>아니요. 연간 구독권의 12개월 할부 결제는 <strong>매년 갱신되는 구독권 요금을 12개월에 나눠 결제</strong>하는 방식이라, 구독 취소를 하셔도 매달 할부 결제는 자동 중단되지 않습니다. 할부 중단이나 부분 환불을 원하시면 스픽 고객센터에 별도로 요청해 주세요.</p>
 
   <hr style="margin-bottom: 20px;">
@@ -189,6 +192,21 @@ image: /content/images/refund.jpg
 
   <h3>❓ 핸드폰 소액결제로 결제했는데 환불이 안 되나요?</h3>
   <p>구글 플레이의 핸드폰 소액결제는 청구가 반영된 핸드폰 요금이 이미 납부된 이후에는 환불이 불가합니다. 또한 핸드폰 소액결제는 구글 플레이 정책상 부분 환불 자체가 불가합니다.</p>
+
+  <hr style="margin-bottom: 20px;">
+
+  <h3>❓ 결제를 잘못했어요. 결제 자체를 취소할 수 있나요?</h3>
+  <p>결제일로부터 <strong>7일 이내</strong>라면 전액 환불이 가능하므로, 사실상 결제 취소와 같습니다. 결제 경로(애플 / 구글 / 웹)에 맞는 환불 신청 방법은 3번 섹션을 참고해 주세요. 7일이 지났다면 5번 섹션의 부분 환불 계산 방식이 적용됩니다.</p>
+
+  <hr style="margin-bottom: 20px;">
+
+  <h3>❓ 스픽 결제 영수증은 어디서 받나요?</h3>
+  <p>결제 경로에 따라 확인하는 곳이 다릅니다.</p>
+  <ul>
+    <li><strong>스픽 웹사이트 결제</strong>: 결제 직후 가입 이메일로 영수증(Paddle, Stripe·Link, NICE Payments)이 발송됩니다. 환불 요청 시 이 영수증 번호를 함께 전달하면 처리가 빠릅니다.</li>
+    <li><strong>애플 앱스토어 결제</strong>: Apple ID 이메일로 영수증이 발송되며, 아이폰 설정 → Apple ID → 미디어 및 구입 항목 → 구입 내역에서도 확인할 수 있습니다.</li>
+    <li><strong>구글 플레이스토어 결제</strong>: 구글 계정 이메일로 'GPA'로 시작하는 주문번호가 적힌 영수증이 발송되며, 플레이 스토어 앱 → 프로필 → 결제 및 정기 결제 → 예산 및 기록에서도 확인할 수 있습니다.</li>
+  </ul>
 
   <hr style="margin-bottom: 20px;">
 
@@ -237,7 +255,7 @@ image: /content/images/refund.jpg
     },
     {
       "@type": "Question",
-      "name": "할부 결제 중에 구독 취소하면 할부도 같이 멈추나요?",
+      "name": "할부 결제 중에 구독 취소(해지)하면 할부도 같이 멈추나요?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "아니요. 연간 구독권의 12개월 할부 결제는 매년 갱신되는 구독권 요금을 12개월에 나눠 결제하는 방식이라, 구독 취소를 하셔도 매달 할부 결제는 자동 중단되지 않습니다. 할부 중단이나 부분 환불을 원하시면 스픽 고객센터에 별도로 요청해 주세요."
@@ -273,6 +291,22 @@ image: /content/images/refund.jpg
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "구글 플레이의 핸드폰 소액결제는 청구가 반영된 핸드폰 요금이 이미 납부된 이후에는 환불이 불가합니다. 또한 핸드폰 소액결제는 구글 플레이 정책상 부분 환불 자체가 불가합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "결제를 잘못했어요. 결제 자체를 취소할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "결제일로부터 7일 이내라면 전액 환불이 가능하므로 사실상 결제 취소와 같습니다. 결제 경로(애플, 구글, 웹)에 맞는 방법으로 환불을 신청해 주세요. 7일이 지났다면 이용분과 위약금을 공제한 부분 환불 방식이 적용됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "스픽 결제 영수증은 어디서 받나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "웹사이트 결제는 결제 직후 가입 이메일로 Paddle, Stripe·Link, NICE Payments 영수증이 발송됩니다. 애플 앱스토어 결제는 Apple ID 이메일로 영수증이 오며 설정 → Apple ID → 미디어 및 구입 항목 → 구입 내역에서도 확인할 수 있습니다. 구글 플레이 결제는 구글 계정 이메일로 GPA로 시작하는 주문번호가 적힌 영수증이 오며 플레이 스토어 앱 → 프로필 → 결제 및 정기 결제 → 예산 및 기록에서도 확인할 수 있습니다."
       }
     }
   ]

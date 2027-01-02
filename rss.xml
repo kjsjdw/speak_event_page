@@ -14,14 +14,19 @@ layout: null
 
     <item>
       <title>{{ site.data.seo.title | default: site.title | xml_escape }}</title>
-
-      <description>스픽 정보가 최신 버전으로 업데이트 되었습니다. ({{ site.time | date: "%Y년 %m월 %d일" }})</description>
-
+      <description>{{ site.data.seo.description | default: site.description | xml_escape }}</description>
       <link>{{ site.url }}/</link>
       <guid isPermaLink="true">{{ site.url }}/</guid>
-
       <pubDate>{{ site.time | date_to_rfc822 }}</pubDate>
     </item>
+{% assign docs = site.pages | where_exp: "p", "p.permalink" | where_exp: "p", "p.title" | where_exp: "p", "p.layout == 'default'" | sort: "permalink" %}{% for p in docs %}{% if p.permalink != "/" %}
+    <item>
+      <title>{{ p.title | xml_escape }}</title>
+      <description>{{ p.description | xml_escape }}</description>
+      <link>{{ site.url }}{{ p.permalink }}</link>
+      <guid isPermaLink="true">{{ site.url }}{{ p.permalink }}</guid>
+      <pubDate>{{ p.last_modified_at | default: site.time | date_to_rfc822 }}</pubDate>
+    </item>{% endif %}{% endfor %}
 
   </channel>
 </rss>

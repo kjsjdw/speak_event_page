@@ -2,7 +2,7 @@
 layout: default
 title: "스픽 내돈내산 후기 모음 - 직접 써본 학습 효과와 장단점"
 permalink: /reviews/
-description: "6년째 스픽을 쓰며 결제 전 많이 묻는 6가지에 실제 앱 화면으로 답하고, 직접 쓴 블로그 후기를 모았어요."
+description: "스픽 6년차 사용자가 직접 겪은 시행착오, 하루 루틴, 실제로 고쳐 받은 영어 문장과 솔직한 단점을 앱 화면으로 정리하고 블로그 후기를 모았어요."
 last_modified_at: 2027-01-02
 image: /content/images/reviews.jpg
 ---
@@ -24,161 +24,159 @@ image: /content/images/reviews.jpg
 
 <hr style="border: 0; border-top: 1px solid #eee; margin: 30px 0;">
 
-<h2 id="qna" style="font-size: 1.4rem; font-weight: bold; padding-top: 100px; margin-top: -80px; padding-bottom: 10px;">스픽 6년 사용 후기 — 결제 전 가장 궁금한 6가지, 실제 화면으로 답해요</h2>
+<h2 id="qna" style="font-size: 1.4rem; font-weight: bold; padding-top: 100px; margin-top: -80px; padding-bottom: 10px;">스픽 6년차 사용 후기 — 시행착오부터 고쳐 받은 문장까지</h2>
 
-<p>저도 처음엔 "결제해 놓고 며칠 만에 안 켜면 어쩌지", "AI랑 말하는 게 정말 실력이 될까" 하는 걱정부터 했어요. 그렇게 시작한 스픽을 어느새 <strong>6년째</strong> 쓰고 있어요. 기능을 길게 늘어놓기보다, 주변에서 결제 전에 제일 많이 물어보는 질문 6가지에 제 학습 화면을 보여 드리면서 솔직하게 답해 볼게요.</p>
+<p>영어 앱은 이것저것 많이 깔아 봤는데, 이렇게 오래 남은 건 스픽 하나예요. 올해로 6년차가 됐어요. 기능 설명은 다른 페이지에 정리해 두었으니, 여기서는 제가 직접 겪은 것만 적어 볼게요. 처음에 잘못 썼던 방법, 하루 루틴, 실제로 고쳐 받은 문장, 맞춤 수업과 복습 수업을 쓰는 방법, 그리고 불편한 점까지요.</p>
 
 <div style="background-color: #f8faff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 20px 24px; margin: 24px 0;">
-  <p style="margin: 0 0 8px 0; font-weight: bold; color: #1a202c;">📑 질문 바로 가기</p>
+  <p style="margin: 0 0 8px 0; font-weight: bold; color: #1a202c;">📑 후기 바로 가기</p>
   <ol style="line-height: 1.9; margin: 0; padding-left: 20px;">
-    <li><a href="#qna-1" style="color: #4a5568; text-decoration: none;">AI랑 연습하면 정말 영어가 늘까요?</a></li>
-    <li><a href="#qna-2" style="color: #4a5568; text-decoration: none;">바쁜데 하루에 얼마나 해야 할까요?</a></li>
-    <li><a href="#qna-3" style="color: #4a5568; text-decoration: none;">왕초보라 말이 막히면 어떡하죠?</a></li>
-    <li><a href="#qna-4" style="color: #4a5568; text-decoration: none;">프리미엄이랑 프리미엄 플러스, 뭘 골라야 할까요?</a></li>
-    <li><a href="#qna-5" style="color: #4a5568; text-decoration: none;">영어 말고 일본어도 되나요?</a></li>
-    <li><a href="#qna-6" style="color: #4a5568; text-decoration: none;">솔직히 아쉬운 점은 없나요?</a></li>
+    <li><a href="#qna-1" style="color: #4a5568; text-decoration: none;">외우기만 하던 영어, 처음으로 입이 바빠졌어요</a></li>
+    <li><a href="#qna-2" style="color: #4a5568; text-decoration: none;">프리톡만 하다가 제자리걸음을 했어요</a></li>
+    <li><a href="#qna-3" style="color: #4a5568; text-decoration: none;">불꽃 636일, 바쁜 날엔 10분만</a></li>
+    <li><a href="#qna-4" style="color: #4a5568; text-decoration: none;">제가 실제로 고쳐 받은 문장들</a></li>
+    <li><a href="#qna-5" style="color: #4a5568; text-decoration: none;">나만의 수업은 이렇게 만들어요</a></li>
+    <li><a href="#qna-6" style="color: #4a5568; text-decoration: none;">틀린 문장은 복습 수업으로 한 번 더</a></li>
+    <li><a href="#qna-7" style="color: #4a5568; text-decoration: none;">챗GPT랑은 이렇게 나눠 써요</a></li>
+    <li><a href="#qna-8" style="color: #4a5568; text-decoration: none;">솔직히 불편한 점도 있어요</a></li>
   </ol>
 </div>
 
-<h3 id="qna-1" style="padding-top: 90px; margin-top: -70px;">Q1. AI랑 연습하면 정말 영어가 늘까요?</h3>
+<h3 id="qna-1" style="padding-top: 90px; margin-top: -70px;">1. 외우기만 하던 영어, 처음으로 입이 바빠졌어요</h3>
 
-<p>6년 써 보고 남은 답은 두 가지예요. <strong>말하는 양 자체가 확 늘고</strong>, <strong>틀린 문장을 그 자리에서 다시 말하게 만든다</strong>는 거예요.</p>
+<p>처음엔 솔직히 "영어 앱이 다 거기서 거기지" 하는 마음이었어요. 그전까지 제 영어 공부는 좋아 보이는 표현을 노트에 적고 외우는 게 전부였거든요. 아는 표현은 늘었는데, 정작 제 입으로 말해 본 시간은 거의 없었어요.</p>
 
-<p>아래는 폰 스픽(AI 튜터와 10분 통화)을 끝내고 받은 결과 화면이에요. 한 번 통화에서 제가 한 말을 정리해 주고, 어색했던 문장을 이렇게 짚어 줘요.</p>
-
-<div class="step-media" style="margin: 20px 0 8px 0;">
-  <img src="/content/images/review-phone-speak-report.jpg" alt="스픽 폰 스픽 통화 후 결과 화면 - 대화 주제 요약과 교정·새 단어 개수" loading="lazy" style="display:block; width:100%; max-width:360px; margin:0 auto; border-radius:12px;">
-</div>
-<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">폰 스픽 통화가 끝나면 나온 결과 화면이에요. 대화 주제 요약과 교정받은 문장 수가 정리돼요.</p>
-
-<p>실제로 고쳐 받은 문장 몇 개만 옮겨 볼게요.</p>
-
-<ul>
-  <li><code>I listen to a music</code> → <code>I listened to some music</code></li>
-  <li><code>the lyrics is simple</code> → <code>the lyrics are simple</code></li>
-  <li><code>My husband sometimes say</code> → <code>My husband sometimes says</code></li>
-  <li><code>move gentler</code> → <code>move more gently</code></li>
-</ul>
-
-<p>하나같이 아는 문법인데, 입으로 말할 때는 꼭 빠지더라고요. 스픽이 좋은 건 여기서 "아, 틀렸구나" 하고 넘어가지 않는다는 점이에요. <strong>'자주 틀리는 부분을 연습해 보세요'</strong>로 바로 이어져서, 고친 문장을 제 입으로 다시 말하게 해요.</p>
+<p>그런데 첫날부터 쉴 틈이 없더라고요. 영상에서 선생님이 패턴 하나를 알려 주면, 그다음부터는 계속 제가 말해야 해요. 20분 정도 하고 나면 100문장 가까이 소리 내어 말하게 돼요. 눈으로 보던 영어가 처음으로 입으로 옮겨 가는 느낌이었어요.</p>
 
 <div class="step-media" style="margin: 20px 0 8px 0;">
-  <img src="/content/images/review-mistake-practice.jpg" alt="스픽 자주 틀리는 부분을 연습해 보세요 화면 - 통화에서 틀린 문장 목록" loading="lazy" style="display:block; width:100%; max-width:360px; margin:0 auto; border-radius:12px;">
+  <img src="/content/images/review-video-lesson.jpg" alt="스픽 영어 비디오 레슨 - If I were you, I'd study psychology 패턴을 설명하는 원어민 선생님" loading="lazy" style="display:block; width:100%; max-width:360px; margin:0 auto; border-radius:12px;">
 </div>
-<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">통화에서 틀린 문장이 '자주 틀리는 부분'으로 모여요.</p>
+<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">영상 레슨에서 선생님이 "여러분 차례예요!" 하면 그때부터 제가 말할 차례예요.</p>
+
+<p>지금도 기억나는 건 <code>I should've</code>, <code>I shouldn't have</code> 패턴을 배운 날이에요. 선생님이 출근길에 기름을 넣느라 늦었다며 <code>I should've filled up on gas last night</code>, 알람을 미뤘다며 <code>I shouldn't have snoozed my alarm</code> 하는데, 딱 제 아침 같더라고요. 공감하면서 따라 하다 보니 나중에는 생각하기도 전에 입에서 먼저 나왔어요.</p>
+
+<h3 id="qna-2" style="padding-top: 90px; margin-top: -70px;">2. 프리톡만 하다가 제자리걸음을 했어요</h3>
+
+<p>한동안은 <strong>레슨과 스피킹 연습은 건너뛰고 매일 프리톡만</strong> 했어요. AI랑 자유롭게 대화하는 게 더 실전 같았거든요. 그런데 그렇게 하다 보니 제가 쓰는 표현이 늘 똑같고, 대화 주제도 비슷비슷해지더라고요. 막상 할 말이 안 떠올라 답답한 날도 많았고요.</p>
+
+<p>그래서 순서를 다시 지켰어요. <strong>영상 레슨으로 표현을 배우고 → 스피킹 연습으로 입에 붙이고 → 그걸 프리톡에서 써먹기.</strong> 이렇게 하니까 프리톡에서 한국어로 먼저 생각하고 번역하는 단계가 확 줄었어요. 배운 표현을 제 이야기에 바로 넣어 보는 게 제일 오래 남았어요.</p>
+
+<p>오픽을 준비하는 분이라면 프리톡의 오픽 연습 주제로 시험처럼 바로 답해 보는 것도 도움이 됐어요.</p>
+
+<p>프리톡을 어떻게 쓰는지는 <a href="/freetalk/" style="color: #1c49ff;">스픽 프리톡 후기</a>에 따로 적어 두었어요.</p>
+
+<h3 id="qna-3" style="padding-top: 90px; margin-top: -70px;">3. 불꽃 636일, 바쁜 날엔 10분만</h3>
+
+<p>처음 목표는 단순했어요. <strong>100일 연속 학습을 채워서 헌드레드 클럽 티셔츠 받기.</strong> 그런데 100일을 채우고 나니 이 기록을 끊기가 너무 아깝더라고요. 그렇게 이어 온 불꽃이 캡처할 때 기준으로 <strong>636일</strong>이에요.</p>
 
 <div class="step-media" style="margin: 20px 0 8px 0;">
-  <video autoplay loop muted playsinline preload="metadata" style="display:block; width:100%; max-width:360px; margin:0 auto; border-radius:12px;">
-    <source src="/content/videos/review-instant-review.mp4" type="video/mp4">
-    스픽 즉시 복습 화면 녹화 - 고친 문장을 다시 말하기
-  </video>
+  <img src="/content/images/review-streak-home.jpg" alt="스픽 영어 코스 홈 화면 - 오른쪽 위 연속 학습 불꽃 636일" loading="lazy" style="display:block; width:100%; max-width:360px; margin:0 auto; border-radius:12px;">
 </div>
-<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">틀렸던 문장을 바로 다시 말해 보는 즉시 복습 화면이에요.</p>
+<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">오른쪽 위 불꽃 숫자가 제 연속 학습 기록이에요.</p>
 
-<p>이걸 반복하다 보니 비슷한 문장을 말할 때 확실히 덜 틀리게 됐어요. 폰 스픽이 어떻게 진행되는지는 <a href="/phone-call/" style="color: #1c49ff;">폰 스픽 전화 학습 안내</a>에 따로 정리해 두었어요.</p>
+<p>비결이라면 욕심을 안 내는 거예요. 시간 많은 날은 레슨에 프리톡까지 하고, 바쁜 날은 <strong>레슨 하나, 딱 10분</strong>만 해요. 레슨 하나만 끝내도 불꽃이 켜지거든요. 깜빡하고 하루를 놓쳐도 이틀 안에 레슨 두 개를 하면 기록을 살릴 수 있어서, 한 번 빠졌다고 포기하게 되지는 않았어요.</p>
 
-<h3 id="qna-2" style="padding-top: 90px; margin-top: -70px;">Q2. 바쁜데 하루에 얼마나 해야 할까요?</h3>
 
-<p>한 시간짜리 인강은 며칠 지나면 밀리기 마련이잖아요. 저는 바쁜 날엔 <strong>딱 10분만</strong> 해요. 화면 오른쪽 위 <strong>불꽃(연속 학습 기록)</strong>을 안 꺼뜨리는 게 제 목표예요.</p>
+<h3 id="qna-4" style="padding-top: 90px; margin-top: -70px;">4. 제가 실제로 고쳐 받은 문장들</h3>
 
-<div class="step-media" style="margin: 20px 0 8px 0;">
-  <img src="/content/images/review-streak-home.jpg" alt="스픽 영어 코스 홈 화면 - 오른쪽 위 연속 학습 불꽃 기록과 유닛 레슨" loading="lazy" style="display:block; width:100%; max-width:360px; margin:0 auto; border-radius:12px;">
-</div>
-<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">영어 코스 홈 화면이에요. 오른쪽 위 불꽃 숫자가 제 연속 학습 기록이에요.</p>
-
-<p>10분이 짧아 보여도, 빈칸을 채워 소리 내어 말하는 스피킹 연습이나 프리톡을 하면 <strong>보는 시간보다 말하는 시간이 훨씬 길어요.</strong> 그래서 생각보다 많은 문장을 입 밖으로 내게 돼요. 제가 6년째 앱을 안 지우고 있는 가장 큰 이유예요.</p>
-
-<div class="step-media" style="margin: 20px 0 8px 0;">
-  <img src="/content/images/review-fill-blank-speaking.jpg" alt="스픽 빈칸 채워 말하기 스피킹 연습 화면" loading="lazy" style="display:block; width:100%; max-width:360px; margin:0 auto; border-radius:12px;">
-</div>
-<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">빈칸을 채워서 소리 내어 말하는 스피킹 연습이에요.</p>
-
-<h3 id="qna-3" style="padding-top: 90px; margin-top: -70px;">Q3. 왕초보라 말이 막히면 어떡하죠?</h3>
-
-<p>저도 처음엔 갑자기 영어로 대답하라고 하면 머리가 하얘질까 봐 걱정했어요. 그럴 땐 레슨 설정에서 <strong>초보 모드</strong>를 켜 두면 훨씬 편하게 이어갈 수 있어요.</p>
-
-<ul>
-  <li><strong>항상 힌트 표시</strong>: 다음에 할 말을 예시로 보여 줘요.</li>
-  <li><strong>교정 사항 항상 표시</strong></li>
-  <li><strong>번역 항상 표시</strong></li>
-  <li><strong>천천히 듣기</strong>, <strong>자동 녹음</strong></li>
-</ul>
-
-<div class="step-media" style="margin: 20px 0 8px 0;">
-  <img src="/content/images/japanese-beginner-mode.jpg" alt="스픽 레슨 설정 초보 모드 - 한글 표시·힌트·교정·번역 항상 표시" loading="lazy" style="display:block; width:100%; max-width:360px; margin:0 auto; border-radius:12px;">
-</div>
-<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">초보 모드를 켜면 힌트, 교정, 번역이 한꺼번에 켜져요.</p>
-
-<p>레슨 중에 궁금한 표현이 생기면 <strong>'무엇이든 물어보세요'</strong> 창에 한국어로 바로 물어보면 돼요. 사전 찾느라 흐름이 끊길 일이 없어요.</p>
-
-<div class="step-media" style="margin: 20px 0 8px 0;">
-  <img src="/content/images/review-ask-anything.jpg" alt="스픽 레슨 중 무엇이든 물어보세요 AI 질문 창" loading="lazy" style="display:block; width:100%; max-width:360px; margin:0 auto; border-radius:12px;">
-</div>
-<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">레슨 중에 바로 열 수 있는 AI 질문 창이에요.</p>
-
-<h3 id="qna-4" style="padding-top: 90px; margin-top: -70px;">Q4. 프리미엄이랑 프리미엄 플러스, 뭘 골라야 할까요?</h3>
-
-<p>결제 직전에 제일 고민되는 부분이죠. 앱 안내 화면 기준으로 보면 차이는 단순해요.</p>
+<p>6년을 써도 틀리는 건 틀려요. 다 아는 문법인데 말로 하면 꼭 빠지는 것들이요. 그래서 스픽이 고쳐 준 문장을 모아 봤어요. 전부 제가 실제로 말했던 문장이에요.</p>
 
 <table>
   <thead>
     <tr>
-      <th>멤버십</th>
-      <th>쓸 수 있는 것</th>
+      <th>제가 한 말</th>
+      <th>고쳐 받은 말</th>
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td>프리미엄</td>
-      <td>정규 커리큘럼(왕초보·초급·중급 영상 레슨 + 스피킹 연습), 스마트 복습, 저장한 문장 보기</td>
-    </tr>
-    <tr>
-      <td><strong>프리미엄 플러스</strong></td>
-      <td>프리미엄 기능 전부 + <strong>폰 스픽(AI 튜터 10분 통화)</strong>, 실수 자동 복습 레슨, 관심사 맞춤 레슨, 맞춤 롤플레이와 교정 리포트</td>
-    </tr>
+    <tr><td><code>I'm having a second thought.</code></td><td><code>I'm having second thoughts.</code></td></tr>
+    <tr><td><code>Are you working on the same field?</code></td><td><code>Are you working in the same field?</code></td></tr>
+    <tr><td><code>until too late</code></td><td><code>so late last night</code></td></tr>
+    <tr><td><code>I listen to a music</code></td><td><code>I listened to some music</code></td></tr>
+    <tr><td><code>the lyrics is simple</code></td><td><code>the lyrics are simple</code></td></tr>
+    <tr><td><code>My husband sometimes say</code></td><td><code>My husband sometimes says</code></td></tr>
+    <tr><td><code>move gentler</code></td><td><code>move more gently</code></td></tr>
   </tbody>
 </table>
 
-<div class="step-media" style="margin: 20px 0 8px 0;">
-  <img src="/content/images/review-practice-tab-locked.jpg" alt="스픽 연습 탭 - AI 튜터와 통화하기 프리미엄 플러스로 잠금 해제하기" loading="lazy" style="display:block; width:100%; max-width:360px; margin:0 auto; border-radius:12px;">
-</div>
-<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">프리미엄에서는 연습 탭의 'AI 튜터와 통화하기'가 잠겨 있어요.</p>
+<p><code>work on</code>과 <code>work in</code>은 설명까지 들으니 확실히 정리됐어요. 분야를 말할 땐 <code>in</code>, 프로젝트나 과제를 할 땐 <code>on</code>을 더 자주 쓴다고요. 사람 앞이었으면 민망했을 실수인데, AI 앞이라 부담 없이 고쳐 나갈 수 있었어요.</p>
 
 <div class="step-media" style="margin: 20px 0 8px 0;">
-  <img src="/content/images/review-plus-features.jpg" alt="스픽 프리미엄 플러스 포함 기능 안내 화면" loading="lazy" style="display:block; width:100%; max-width:360px; margin:0 auto; border-radius:12px;">
+  <img src="/content/images/review-freetalk-laundry.jpg" alt="스픽 프리톡 비주얼 모드 - I use laundromachine 문장에 washing machine으로 교정 안내" loading="lazy" style="display:block; width:100%; max-width:360px; margin:0 auto; border-radius:12px;">
 </div>
-<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">앱에서 보여 주는 프리미엄 플러스 포함 기능이에요.</p>
+<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">'laundromachine'이라고 지어낸 단어를 말했더니 'washing machine'이라고 알려 줬어요.</p>
 
-<p>기초 표현을 차근차근 따라 말하는 게 목표라면 프리미엄으로도 충분해요. 저처럼 <strong>실전처럼 수다 떨고, 내 실수를 자동으로 모아서 복습</strong>까지 하고 싶다면 프리미엄 플러스가 만족도가 훨씬 높았어요. 기능 차이는 <a href="/premium-vs-plus/" style="color: #1c49ff;">프리미엄 vs 프리미엄 플러스 비교</a>에 더 자세히 있어요.</p>
+<h3 id="qna-5" style="padding-top: 90px; margin-top: -70px;">5. 나만의 수업은 이렇게 만들어요</h3>
 
-<h3 id="qna-5" style="padding-top: 90px; margin-top: -70px;">Q5. 영어 말고 일본어도 되나요?</h3>
+<p>정해진 코스만 따라가면 가끔 "이 표현을 내가 언제 쓰지?" 싶을 때가 있어요. 그럴 때 쓰는 게 <strong>나만의 수업</strong>이에요. 제가 만드는 순서는 이래요.</p>
 
-<p>영어만 되는 줄 아는 분이 많은데, 이제 <strong>일본어 코스</strong>가 나왔고 <strong>중국어(간체)</strong>도 모국어를 한국어로 둔 채 배울 수 있어요. 구조는 영어랑 같아서, 짧은 영상을 보고 따라 말하면서 발음이나 장음 같은 포인트를 짚어 줘요.</p>
+<ol>
+  <li><strong>그날 코스 수업을 먼저 끝내요.</strong> 수업이 끝나면 나만의 수업을 만들 수 있어요.</li>
+  <li><strong>요즘 제 생활에서 주제를 골라요.</strong> 거창할 필요 없이 요즘 고민하는 것, 관심 있는 것이면 돼요.</li>
+  <li><strong>AI가 수업을 만들어 줘요.</strong> 그날 배운 표현을 제가 고른 주제 안에 넣어서, 실제로 말해 볼 수 있는 대화로 바꿔 줘요.</li>
+</ol>
+
+<p>요가 학원에 갈지 집에서 할지 고민하던 때가 있었어요. 그날 코스에서 <code>torn between</code>, <code>leaning toward</code>를 배우고 그 고민을 주제로 수업을 만들었더니, 두 표현이 제 고민에 그대로 들어가 있더라고요. 예문을 외울 때보다 제 얘기로 말해 본 표현이 훨씬 오래 남았어요.</p>
+
+<p>코스와 상관없이 AI 튜터에게 원하는 주제로 바로 수업을 만들어 달라고 할 수도 있어요. 맞춤 수업은 프리미엄은 하루 3개까지, 프리미엄 플러스는 제한 없이 만들 수 있어요.</p>
+
+<h3 id="qna-6" style="padding-top: 90px; margin-top: -70px;">6. 틀린 문장은 복습 수업으로 한 번 더</h3>
+
+<p>스픽을 오래 쓰게 된 가장 큰 이유가 이거예요. <strong>틀린 걸 고쳐 주고 끝나지 않고, 제 실수만 모아서 다시 말하게 해요.</strong></p>
+
+<p>폰 스픽(AI 튜터와 10분 통화)이나 프리톡이 끝나면 그날 말한 양과 교정받은 문장이 정리돼요.</p>
 
 <div class="step-media" style="margin: 20px 0 8px 0;">
-  <img src="/content/images/review-japanese-lesson.jpg" alt="스픽 일본어 코스 영상 레슨 - ありがとうございます" loading="lazy" style="display:block; width:100%; max-width:360px; margin:0 auto; border-radius:12px;">
+  <img src="/content/images/review-call-summary.jpg" alt="스픽 폰 스픽 통화 후 결과 화면 - 말한 문장 38개, 말한 시간 8분, 교정 3개, 새 단어 15개" loading="lazy" style="display:block; width:100%; max-width:420px; margin:0 auto; border-radius:12px;">
 </div>
-<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">일본어 코스 영상 레슨 화면이에요.</p>
+<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">저녁 산책과 음악 이야기를 한 날이에요. 8분 동안 38문장을 말했어요.</p>
 
-<p>저는 영어가 메인이라 일본어는 가볍게 곁들이는 정도로 쓰고 있어요. 참고로 모국어를 영어로 바꾸면 스페인어·프랑스어·이탈리아어도 영어 설명으로 배울 수 있어요.</p>
-
-<p>일본어·중국어 코스는 <a href="/japanese-chinese/" style="color: #1c49ff;">스픽 일본어·중국어 한국어로 배우기</a>에 영상과 함께 정리해 두었어요.</p>
-
-<h3 id="qna-6" style="padding-top: 90px; margin-top: -70px;">Q6. 솔직히 아쉬운 점은 없나요?</h3>
-
-<p>있어요. 앱에도 "AI 튜터는 실수를 할 수 있습니다"라고 적혀 있듯이, 가끔 미묘한 문맥이나 농담을 엉뚱하게 받아칠 때가 있어요. 그래도 사람 눈치 안 보고 <strong>매일 10분씩 제 이야기를 영어로 쏟아내고</strong>, 자주 틀리는 문법을 스마트 복습으로 꾸준히 줄여 가는 도구로는 아직 스픽만 한 걸 못 찾았어요.</p>
+<p>그다음에 바로 <strong>'자주 틀리는 부분을 연습해 보세요'</strong> 화면이 떠요. 이날은 <code>I listened to some music</code>, <code>My husband sometimes says</code> 두 문장이 올라왔어요. 지금 바로 연습할 수도 있고, '나중에 할게요'를 누르면 연습 탭의 '오답 및 관심사 기반 맞춤 레슨'에 모여요.</p>
 
 <div class="step-media" style="margin: 20px 0 8px 0;">
-  <img src="/content/images/review-freetalk-cafe.jpg" alt="스픽 프리톡 비주얼 모드 - 3D 캐릭터와 커피 주제로 대화" loading="lazy" style="display:block; width:100%; max-width:360px; margin:0 auto; border-radius:12px;">
+  <img src="/content/images/review-mistake-list.jpg" alt="스픽 자주 틀리는 부분을 연습해 보세요 화면 - I listened to some music, My husband sometimes says" loading="lazy" style="display:block; width:100%; max-width:480px; margin:0 auto; border-radius:12px;">
 </div>
-<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">프리톡에서 캐릭터와 커피 이야기를 나누는 화면이에요.</p>
+<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">통화에서 틀린 문장이 복습 목록으로 바로 올라와요.</p>
 
-<h3 style="margin-top: 36px;">✅ 이런 분께 추천해요</h3>
+<p>복습 수업은 처음엔 힌트가 조금 보이다가, 점점 힌트 없이 문장을 완성해서 말해야 해요. 프리톡에서 <code>second thought</code>라고 틀렸던 날도 이렇게 몇 번 반복하고 나니 다음엔 안 틀릴 것 같은 감각이 생겼어요.</p>
+
+<div class="step-media" style="margin: 20px 0 8px 0;">
+  <img src="/content/images/review-mistake-redo.jpg" alt="스픽 복습 수업 - I'm ___ of tired now 빈칸을 채워 다시 말하기" loading="lazy" style="display:block; width:100%; max-width:360px; margin:0 auto; border-radius:12px;">
+</div>
+<p style="text-align: center; font-size: 14px; color: #666; margin: 0 0 24px 0;">가려진 단어를 채워서 다시 말해요.</p>
+
+<p>따로 복습 계획을 안 세워도, 잊어버릴 때쯤(10분 후, 하루 뒤, 일주일 뒤) 복습 수업이 다시 돌아와요. 발음도 마찬가지예요. 저는 <code>z</code> 발음을 계속 틀렸는데 그 부분만 반복해서 나와서 혼자서도 고칠 수 있었어요.</p>
+
+<p>팁 하나만 드리면, 폰 스픽의 피드백과 전체 대화록은 나중에 다시 볼 수 없어요. 그래서 저는 통화가 끝나면 바로 복습하거나, 필요한 부분은 캡처해 둬요. 통화가 어떻게 진행되는지는 <a href="/phone-call/" style="color: #1c49ff;">폰 스픽 사용 후기</a>에 적어 두었어요.</p>
+
+<h3 id="qna-7" style="padding-top: 90px; margin-top: -70px;">7. 챗GPT랑은 이렇게 나눠 써요</h3>
+
+<p>"챗GPT 있는데 굳이 돈 내고 앱을 써야 해?" 저도 똑같이 생각했어요. 그래서 둘 다 써 봤는데 잘하는 게 달랐어요.</p>
 
 <ul>
-  <li>올해는 눈으로 보는 공부 말고 <strong>진짜 입으로 하는 영어</strong>를 해 보고 싶은 분</li>
-  <li>과외나 전화영어는 부담스럽지만 <strong>교정과 즉시 복습</strong>은 꼭 받고 싶은 분</li>
-  <li>영어와 함께 <strong>일본어</strong>까지 한 앱에서 시작해 보고 싶은 분</li>
+  <li><strong>챗GPT</strong>: 영어 이메일이나 글을 다듬을 때, 모르는 표현을 물어볼 때 써요. 대신 오늘 뭘 공부할지 제가 정해야 하고, 제가 자주 틀리는 패턴을 따로 모아 주지는 않아요.</li>
+  <li><strong>스픽</strong>: 매일 입으로 말하는 연습은 스픽으로 해요. 할 일이 정해져 있고, 제 실수와 발음이 알아서 쌓여서 복습으로 돌아와요.</li>
+</ul>
+
+<p>참고로 요즘은 영어를 메인으로 하면서 일본어도 가볍게 곁들이고 있어요. 같은 멤버십 안에서 되는 거라 따로 정리해 두었어요(<a href="/japanese-chinese/" style="color: #1c49ff;">스픽 일본어·중국어 한국어로 배우기</a>).</p>
+
+<h3 id="qna-8" style="padding-top: 90px; margin-top: -70px;">8. 솔직히 불편한 점도 있어요</h3>
+
+<ul>
+  <li><strong>조용한 곳이 필요해요.</strong> 소리 내어 말하는 앱이라 카페나 지하철에서는 좀 애매해요.</li>
+  <li><strong>사람과 대화하는 긴장감까지 같지는 않아요.</strong> 대신 틀려도 부담이 없어서, 실제 대화 전에 입을 풀어 두는 용도로는 정말 좋아요.</li>
+  <li><strong>AI도 실수를 해요.</strong> 가끔 미묘한 문맥이나 농담을 엉뚱하게 받아칠 때가 있어요.</li>
+  <li><strong>안 쓰면 아까운 구독이에요.</strong> 결제만 해 두고 안 켜면 손해라서, 저는 불꽃 기록을 붙잡고 버텼어요.</li>
+</ul>
+
+<p>무료 체험은 없지만 결제 후 7일 안에는 전액 환불이 돼요. 일주일 써 보고 나랑 맞는지 판단해도 괜찮아요(<a href="/refund/" style="color: #1c49ff;">환불 규정 정리</a>). 멤버십은 나중에 올리는 건 되지만 내리는 건 안 돼요. 하루 10~20분 가볍게 할 거면 프리미엄으로도 충분하다고 느꼈고, 오픽 같은 시험이나 발표처럼 짧게 집중해서 끌어올려야 할 땐 플러스가 더 잘 맞을 거예요. 자세한 차이는 <a href="/premium-vs-plus/" style="color: #1c49ff;">프리미엄 vs 프리미엄 플러스 비교</a>에 있어요.</p>
+
+<h3 style="margin-top: 36px;">✅ 6년 써 본 제가 추천하는 분</h3>
+
+<ul>
+  <li>문법은 아는데 <strong>막상 말하려면 입이 굳는</strong> 분</li>
+  <li>혼자 공부하면 <strong>뭘 할지 정하다가 지치는</strong> 분</li>
+  <li>틀린 걸 <strong>그냥 넘기지 않고 다시 말해 보는 연습</strong>이 필요한 분</li>
 </ul>
 
 <div class="promo-2027-01" style="background-color: #fff8e6; border: 1px solid #f6c453; border-radius: 12px; padding: 18px 22px; margin: 24px 0;">
